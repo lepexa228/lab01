@@ -4,5 +4,6 @@ msg="Hello appsec world"
 print(msg)
 
 def hello( ):
- print("Hello appsec world")
+ name=input("Enter your name: ")
+ print("Hello appsec world from @"+name)
 hello()
