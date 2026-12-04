@@ -1,7 +1,7 @@
 import typer
 
 
-# CLI entry point.
+# Main function for the greeting application.
 def main(
     name: str,
     lastname: str = typer.Option("", help="Фамилия пользователя."),
