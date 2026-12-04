@@ -1,12 +1,12 @@
 import typer
 
 
-# Main function for the greeting application.
+# Command-line entry point for the greeting application.
 def main(
     name: str,
     lastname: str = typer.Option("", help="Фамилия пользователя."),
     formal: bool = typer.Option(False, "--formal", "-f", help="Использовать формальное приветствие."),
-):
+) -> None:
     """
     Говорит "Привет" пользователю, опционально используя фамилию и формальный стиль.
     """
